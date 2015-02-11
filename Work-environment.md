@@ -8,7 +8,7 @@ Then install virtualbox.
 
 `sudo apt-get install virtualbox`
 
-Now you have to configure vagrant. We have made almost everything by writing a Vagrantfile so that you only have to get into your development folder, move there the Vagrantfile provided by us and run the following command:
+Now you have to configure vagrant. We have made almost everything by writing a Vagrantfile so that you only have to get into your development folder, move there the Vagrantfile provided by us (you can find it in the repo) and run the following command:
 
 `vagrant up`
 

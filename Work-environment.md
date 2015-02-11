@@ -1,5 +1,3 @@
-# Work environment
-
 ## Vagrant setup
 
 Download Vagrant 64bit from [here](http://www.vagrantup.com/downloads)

@@ -20,7 +20,7 @@ The next you have to do is to run postinstall.sh script provided by vagrant. In 
 
 `vagrant ssh`
 
-`sh postinstall.sh`
+`sudo sh postinstall.sh`
 
  Congratulations! You are ready to with us work!
 

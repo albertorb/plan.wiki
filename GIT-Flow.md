@@ -1,4 +1,4 @@
-# Use GIT-Flow with GIT
+## Use GIT-Flow with GIT
 
 In order to make life simpler to your dev mates, you have to follow the next guidelines regarding on GIT.
 
